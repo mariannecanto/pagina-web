@@ -23,12 +23,20 @@
             max-width: 800px;
             margin: 0 auto;
             padding: 26px
-
-
+            
         }
+        article{
+            display: flex;
+        }
+
+        
         img{ 
             height: 300px;
             width: 300px;
+        }
+        .autor{
+            font-weight: bold;
+
         }
 
     </style>
@@ -42,14 +50,57 @@
     </header>
 
     <main>
+        <article>
         <img src="imagem1.jpeg" alt="imagem inicial do blog">
+        <div>
         <h1>juventude</h1>
 <p> O time feminino de Araruna foi campeão do juventude. Voltamos com ouroo. Proxima parada: MACRO!!!</p>
 Dia 13 de Agosto iremos para macro. To muitoooo ansiosa para irmos
 Viver o juventude é uma experiencia incrivel. Ficar alojada junto com as meninas é um sarro.
-
+<button>🏃‍♀️​<span>0</span></button>
+<button>⭐​​ <span>0</span></button>
+</div>
+</article>
+ <main>
+        <article>
+        <img src="imagem1.jpeg" alt="imagem inicial do blog">
+        <div>
+        <h1>juventude</h1>
+<p> O time feminino de Araruna foi campeão do juventude. Voltamos com ouroo. Proxima parada: MACRO!!!</p>
+Dia 13 de Agosto iremos para macro. To muitoooo ansiosa para irmos
+Viver o juventude é uma experiencia incrivel. Ficar alojada junto com as meninas é um sarro.
+<button>🏃‍♀️​<span>0</span></button>
+<button>⭐​​ <span>0</span></button>
+</div>
+</article> <main>
+        <article>
+        <img src="imagem1.jpeg" alt="imagem inicial do blog">
+        <div>
+        <h1>juventude</h1>
+<p> O time feminino de Araruna foi campeão do juventude. Voltamos com ouroo. Proxima parada: MACRO!!!</p>
+Dia 13 de Agosto iremos para macro. To muitoooo ansiosa para irmos
+Viver o juventude é uma experiencia incrivel. Ficar alojada junto com as meninas é um sarro.
+<button>🏃‍♀️​<span>0</span></button>
+<button>⭐​​ <span>0</span></button>
+</div>
+</article>
 </main>
-
 </body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao){
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+        }
+    })
+
+
+
+
+</script>
 
 </html>
